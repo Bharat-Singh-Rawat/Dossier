@@ -130,6 +130,9 @@ window.PROFILE = {
   ],
 
   publications: [
+    { venue: "Preprint (2026)", title: "Reduced Order Modelling Towards a Digital Twin for the AEgIS Experiment.",
+      authors: "Rawat, B.S.; Rienäcker, B.; Kumar, N.; Xu, Q.; Hill, A.D.; Chandran, S.; Welsch, C.P.; AEgIS Collaboration",
+      url: "https://www.researchgate.net/publication/418710231_Reduced_Order_Modelling_Towards_a_Digital_Twin_for_the_AEgIS_Experiment" },
     { venue: "Instruments (2026)", title: "Invasiveness study of supersonic gas-curtain-based ionization profile monitor for medical accelerators.",
       authors: "Butcher, W.; Kumar, N.; Patel, M.; Rawat, B.S.; Stringer, O.; Parambil, F.T.M.; Zhang, H.; Welsch, C.P.", doi: "10.3390/instruments10030035" },
     { venue: "Instruments (2026)", title: "Characterization of the extraction system of supersonic gas curtain-based ionization profile monitor for flash proton therapy.",
