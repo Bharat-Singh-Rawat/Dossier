@@ -392,14 +392,18 @@ window.PROFILE = {
 
   expertise: "Ion source design, beam extraction &amp; transport optimisation, space-charge neutralisation, advanced beam diagnostics, digital twins for charged-particle traps.",
 
-  // Testimonials (button in Research, opens as a spiral notebook): screenshots from the AEgIS
-  // collaboration channel, oldest first. Colleagues' names and faces are blurred in the images.
+  // Testimonials (card in Beyond the lab, opens as a spiral notebook): screenshots of messages about my work.
+  // from = the label on the page. Other people's names, photos, emails and all dates are removed from the images.
   notebook: [
-    { img: "/CV/v2/img/notebook/nb-1.webp", w: 1525, h: 309 },
-    { img: "/CV/v2/img/notebook/nb-2.webp", w: 1529, h: 447 },
-    { img: "/CV/v2/img/notebook/nb-3.webp", w: 1525, h: 411 },
-    { img: "/CV/v2/img/notebook/nb-4.webp", w: 1525, h: 564 },
-    { img: "/CV/v2/img/notebook/nb-5.webp", w: 1516, h: 536 }
+    { img: "/CV/v2/img/notebook/nb-1.webp", w: 1525, h: 309, from: "AEgIS · CERN" },
+    { img: "/CV/v2/img/notebook/nb-2.webp", w: 1529, h: 447, from: "AEgIS · CERN" },
+    { img: "/CV/v2/img/notebook/nb-3.webp", w: 1525, h: 411, from: "AEgIS · CERN" },
+    { img: "/CV/v2/img/notebook/nb-4.webp", w: 1525, h: 564, from: "AEgIS · CERN" },
+    { img: "/CV/v2/img/notebook/nb-5.webp", w: 1516, h: 536, from: "AEgIS · CERN" },
+    { img: "/CV/v2/img/notebook/nb-6.webp", w: 532, h: 568, from: "PY-BEMCS" },
+    { img: "/CV/v2/img/notebook/nb-7.webp", w: 1442, h: 473, from: "PY-BEMCS" },
+    { img: "/CV/v2/img/notebook/nb-8.webp", w: 1427, h: 295, from: "PY-BEMCS" },
+    { img: "/CV/v2/img/notebook/nb-9.webp", w: 503, h: 492, from: "PY-BEMCS" }
   ]
 };
 
