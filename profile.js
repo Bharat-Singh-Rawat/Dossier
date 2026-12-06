@@ -390,7 +390,17 @@ window.PROFILE = {
     }
   ],
 
-  expertise: "Ion source design, beam extraction &amp; transport optimisation, space-charge neutralisation, advanced beam diagnostics, digital twins for charged-particle traps."
+  expertise: "Ion source design, beam extraction &amp; transport optimisation, space-charge neutralisation, advanced beam diagnostics, digital twins for charged-particle traps.",
+
+  // Testimonials (button in Research, opens as a spiral notebook): screenshots from the AEgIS
+  // collaboration channel, oldest first. Colleagues' names and faces are blurred in the images.
+  notebook: [
+    { img: "/CV/v2/img/notebook/nb-1.webp", w: 1525, h: 309 },
+    { img: "/CV/v2/img/notebook/nb-2.webp", w: 1529, h: 447 },
+    { img: "/CV/v2/img/notebook/nb-3.webp", w: 1525, h: 411 },
+    { img: "/CV/v2/img/notebook/nb-4.webp", w: 1525, h: 564 },
+    { img: "/CV/v2/img/notebook/nb-5.webp", w: 1516, h: 536 }
+  ]
 };
 
 /* Tiny helper shared by the themes: map a list to HTML. */
